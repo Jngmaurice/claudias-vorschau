@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Vor dem Livegang: "Allow: /" und Sitemap-Zeile mit echter Domain
+# Sitemap: https://www.example.de/sitemap.xml
